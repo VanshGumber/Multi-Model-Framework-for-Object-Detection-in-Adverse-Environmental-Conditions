@@ -1,0 +1,12 @@
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: motorcycle
+  4: bus
+  5: train
+  6: truck
+nc: 7
+path: /workspace/data/processed/splits/fog_low
+train: images/train
+val: images/val
